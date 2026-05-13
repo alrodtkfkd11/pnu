@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High School English Learning Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', 'Noto Sans KR', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .glass-morphism {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+
+    <nav class="sticky top-0 z-50 glass-morphism border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-600">
+                        ENG Master
+                    </span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#reading" class="hover:text-blue-600 transition">독해</a>
+                    <a href="#vocabulary" class="hover:text-blue-600 transition">어휘</a>
+                    <a href="#grammar" class="hover:text-blue-600 transition">문법</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative py-20 px-4 bg-white overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-0 right-0 -mr-20 -mt-20 w-80 h-80 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
+            <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-80 h-80 bg-indigo-100 rounded-full mix-blend-multiply filter blur-3xl opacity-30"></div>
+        </div>
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span class="inline-block py-1 px-3 mb-4 text-xs font-semibold tracking-wider text-blue-600 uppercase bg-blue-50 rounded-full">
+                2024 학기 영어 학습 지원
+            </span>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-6">
+                더 스마트하게, 더 명확하게<br/>
+                <span class="text-blue-600 underline decoration-indigo-200">성공적인 영어 학습</span>을 위한 가이드
+            </h1>
+            <p class="text-lg text-slate-600 mb-10 leading-relaxed max-w-2xl mx-auto">
+                유형별 독해 전략부터 필수 어휘, 복잡한 문법 정리까지 하나로! 
+                여러분의 학습 효율을 극대화하기 위한 맞춤형 수업 자료를 확인하세요.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button onclick="scrollToSection('materials')" class="bg-blue-600 text-white px-8 py-3 rounded-xl font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-200">
+                    학습 시작하기
+                </button>
+                <button class="bg-white text-slate-700 border border-slate-200 px-8 py-3 rounded-xl font-semibold hover:bg-slate-50 transition">
+                    선생님 소개
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="materials" class="max-w-7xl mx-auto px-4 py-24 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold mb-4">영역별 핵심 학습 자료</h2>
+            <p class="text-slate-500">각 카드를 클릭하여 상세 학습 내용과 자료를 확인하세요.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Card 1: 유형별 영어독해 -->
+            <div id="reading" class="card-hover bg-white rounded-3xl p-8 border border-slate-100 shadow-sm flex flex-col cursor-pointer group">
+                <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-600 transition-colors duration-300">
+                    <svg class="w-8 h-8 text-blue-600 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-4">유형별 영어독해</h3>
+                <p class="text-slate-600 mb-6 flex-grow">
+                    주제 찾기, 빈칸 추론, 순서 배열 등 수능과 내신에 출제되는 모든 유형의 풀이 전략을 분석합니다. 논리적 구조 독해를 연습합니다.
+                </p>
+                <ul class="text-sm text-slate-500 space-y-2 mb-8">
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mr-2"></span>기출 유형 완벽 분석</li>
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mr-2"></span>지문 논리 구조 파악</li>
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-blue-400 rounded-full mr-2"></span>핵심 연결어 정리</li>
+                </ul>
+                <button class="w-full py-3 rounded-xl border border-blue-600 text-blue-600 font-medium hover:bg-blue-600 hover:text-white transition">
+                    자료 보기
+                </button>
+            </div>
+
+            <!-- Card 2: 어휘학습 -->
+            <div id="vocabulary" class="card-hover bg-white rounded-3xl p-8 border border-slate-100 shadow-sm flex flex-col cursor-pointer group">
+                <div class="w-14 h-14 bg-green-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-green-600 transition-colors duration-300">
+                    <svg class="w-8 h-8 text-green-600 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4h13M3 8h9m-9 4h6m4 0l4-4m0 0l4 4m-4-4v12"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-4">필수 어휘학습</h3>
+                <p class="text-slate-600 mb-6 flex-grow">
+                    교육부 권장 필수 어휘와 독해 지문 속 고난도 어휘를 체계적으로 암기합니다. 어근 분석과 영영 풀이를 통해 단어를 깊이 있게 학습합니다.
+                </p>
+                <ul class="text-sm text-slate-500 space-y-2 mb-8">
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-green-400 rounded-full mr-2"></span>주간 핵심 단어장</li>
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-green-400 rounded-full mr-2"></span>어근/접사 중심 연상</li>
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-green-400 rounded-full mr-2"></span>Context기반 단어 시험</li>
+                </ul>
+                <button class="w-full py-3 rounded-xl border border-green-600 text-green-600 font-medium hover:bg-green-600 hover:text-white transition">
+                    단어장 다운로드
+                </button>
+            </div>
+
+            <!-- Card 3: 문법정리 -->
+            <div id="grammar" class="card-hover bg-white rounded-3xl p-8 border border-slate-100 shadow-sm flex flex-col cursor-pointer group">
+                <div class="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-purple-600 transition-colors duration-300">
+                    <svg class="w-8 h-8 text-purple-600 group-hover:text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-4">핵심 문법정리</h3>
+                <p class="text-slate-600 mb-6 flex-grow">
+                    복잡한 문장 구조를 한눈에 파악할 수 있도록 도식화된 문법 노트를 제공합니다. 단순 암기가 아닌 원리 이해 중심의 문법을 완성합니다.
+                </p>
+                <ul class="text-sm text-slate-500 space-y-2 mb-8">
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-purple-400 rounded-full mr-2"></span>10분 개념 완성 영상</li>
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-purple-400 rounded-full mr-2"></span>핵심 구문 분석 맵</li>
+                    <li class="flex items-center"><span class="w-1.5 h-1.5 bg-purple-400 rounded-full mr-2"></span>실전 적용 문제 풀이</li>
+                </ul>
+                <button class="w-full py-3 rounded-xl border border-purple-600 text-purple-600 font-medium hover:bg-purple-600 hover:text-white transition">
+                    문법노트 보기
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <section class="bg-slate-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-2xl font-bold mb-8">학습 중 질문이 있나요?</h2>
+            <div class="inline-flex items-center bg-slate-800 rounded-2xl p-6 border border-slate-700">
+                <div class="text-left">
+                    <p class="text-slate-400 text-sm mb-1">Teacher's Office Hour</p>
+                    <p class="text-lg font-medium">평일 16:00 - 18:00 (어학실 2층)</p>
+                </div>
+                <div class="ml-8 pl-8 border-l border-slate-700 text-left">
+                    <p class="text-slate-400 text-sm mb-1">Email Inquiry</p>
+                    <p class="text-lg font-medium">english.edu@highschool.edu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 text-center text-slate-500 text-sm">
+            <p>© 2024 English Education Center. Designed for Interactive Learning.</p>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Add interaction effect on cards
+        const cards = document.querySelectorAll('.card-hover');
+        cards.forEach(card => {
+            card.addEventListener('click', () => {
+                // 이 부분은 실제 링크 연결이나 모달 표시로 확장 가능합니다.
+                const title = card.querySelector('h3').innerText;
+                console.log(`${title} 섹션으로 이동합니다.`);
+            });
+        });
+    </script>
+
+</body>
+</html>
